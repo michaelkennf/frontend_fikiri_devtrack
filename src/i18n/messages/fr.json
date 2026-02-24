@@ -1,0 +1,74 @@
+{
+  "common": {
+    "dashboard": "Tableau de bord",
+    "projects": "Projets",
+    "teams": "Équipes",
+    "tasks": "Tâches",
+    "audit": "Journaux d'audit",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "loading": "Chargement...",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "create": "Créer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "noData": "Aucune donnée disponible"
+  },
+  "auth": {
+    "login": "Connexion à FIKIRI OPS",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "signingIn": "Connexion...",
+    "loginFailed": "Échec de la connexion"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bienvenue",
+    "totalProjects": "Total Projets",
+    "totalTeams": "Total Équipes",
+    "totalTasks": "Total Tâches",
+    "lateTasks": "Tâches en retard",
+    "completedTasks": "Tâches terminées",
+    "projectProgress": "Progression des projets",
+    "tasksByStatus": "Tâches par statut",
+    "rejectionRate": "Taux de rejet",
+    "averageValidationTime": "Temps moyen de validation (jours)"
+  },
+  "projects": {
+    "title": "Projets",
+    "createProject": "Créer un projet",
+    "name": "Nom",
+    "description": "Description",
+    "status": "Statut",
+    "createdAt": "Créé le"
+  },
+  "teams": {
+    "title": "Équipes",
+    "createTeam": "Créer une équipe",
+    "name": "Nom",
+    "project": "Projet",
+    "members": "Membres"
+  },
+  "tasks": {
+    "title": "Tâches",
+    "createTask": "Créer une tâche",
+    "title": "Titre",
+    "description": "Description",
+    "status": "Statut",
+    "priority": "Priorité",
+    "assignee": "Assigné à",
+    "reviewer": "Réviseur",
+    "deadline": "Date limite",
+    "backlog": "Backlog",
+    "inProgress": "En cours",
+    "submitted": "Soumis",
+    "underReview": "En révision",
+    "approved": "Approuvé",
+    "rejected": "Rejeté",
+    "completed": "Terminé"
+  }
+}

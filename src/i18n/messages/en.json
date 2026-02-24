@@ -1,0 +1,74 @@
+{
+  "common": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "teams": "Teams",
+    "tasks": "Tasks",
+    "audit": "Audit Logs",
+    "settings": "Settings",
+    "logout": "Logout",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "noData": "No data available"
+  },
+  "auth": {
+    "login": "Sign in to FIKIRI OPS",
+    "email": "Email address",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in...",
+    "loginFailed": "Login failed"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome",
+    "totalProjects": "Total Projects",
+    "totalTeams": "Total Teams",
+    "totalTasks": "Total Tasks",
+    "lateTasks": "Late Tasks",
+    "completedTasks": "Completed Tasks",
+    "projectProgress": "Project Progress",
+    "tasksByStatus": "Tasks by Status",
+    "rejectionRate": "Rejection Rate",
+    "averageValidationTime": "Average Validation Time (days)"
+  },
+  "projects": {
+    "title": "Projects",
+    "createProject": "Create Project",
+    "name": "Name",
+    "description": "Description",
+    "status": "Status",
+    "createdAt": "Created At"
+  },
+  "teams": {
+    "title": "Teams",
+    "createTeam": "Create Team",
+    "name": "Name",
+    "project": "Project",
+    "members": "Members"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "createTask": "Create Task",
+    "title": "Title",
+    "description": "Description",
+    "status": "Status",
+    "priority": "Priority",
+    "assignee": "Assignee",
+    "reviewer": "Reviewer",
+    "deadline": "Deadline",
+    "backlog": "Backlog",
+    "inProgress": "In Progress",
+    "submitted": "Submitted",
+    "underReview": "Under Review",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "completed": "Completed"
+  }
+}
